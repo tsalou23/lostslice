@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "main": {
+      "type": "ls5-home",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
