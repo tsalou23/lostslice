@@ -29,15 +29,28 @@
     const [, page, query = '', hash = ''] = m;
     if (page === 'product') {
       const id = new URLSearchParams(query).get('id');
-      return id ? `${LS.root}products/${encodeURIComponent(id)}${hash}` : `${LS.root}collections/all`;
+      return keepPreview(id ? `${LS.root}products/${encodeURIComponent(id)}${hash}` : `${LS.root}collections/all`);
     }
-    return LS.root + PAGES[page + '.html'] + query + hash;
+    return keepPreview(LS.root + PAGES[page + '.html'] + query + hash);
+  };
+  /* Shopify keeps the previewed theme in one cookie per browser. When this theme is a preview (not the live one),
+     every link in the store carries its own preview id, so four tabs can show four themes side by side. */
+  const T = window.Shopify && Shopify.theme;
+  const previewId = T && T.role !== 'main' ? T.id : null;
+  const keepPreview = href => {
+    if (!previewId || !href || !href.startsWith('/') || href.startsWith('//') || /preview_theme_id=|^\/(checkout|cart\/)/.test(href)) return href;
+    const [path, hash = ''] = href.split('#');
+    return `${path}${path.includes('?') ? '&' : '?'}preview_theme_id=${previewId}${hash ? '#' + hash : ''}`;
   };
   const fix = root => {
     if (root.nodeType !== 1) return;
     const list = root.matches && root.matches('a[href]') ? [root] : [];
     root.querySelectorAll && list.push(...root.querySelectorAll('a[href]'));
-    list.forEach(a => { const r = LS.route(a.getAttribute('href')); if (r !== null) a.setAttribute('href', r); });
+    list.forEach(a => {
+      const h = a.getAttribute('href'), r = LS.route(h);
+      const next = keepPreview(r !== null ? r : h);
+      if (next !== h) a.setAttribute('href', next);
+    });
   };
   new MutationObserver(ms => ms.forEach(m => {
     if (m.type === 'attributes') fix(m.target); else m.addedNodes.forEach(fix);
