@@ -36,7 +36,7 @@
   /* Shopify keeps the previewed theme in one cookie per browser. When this theme is a preview (not the live one),
      every link in the store carries its own preview id, so four tabs can show four themes side by side. */
   const T = window.Shopify && Shopify.theme;
-  const previewId = T && T.role !== 'main' ? T.id : null;
+  const previewId = T && (T.role !== 'main' || new URLSearchParams(location.search).has('preview_theme_id')) ? T.id : null;
   const keepPreview = href => {
     if (!previewId || !href || !href.startsWith('/') || href.startsWith('//') || /preview_theme_id=|^\/(checkout|cart\/)/.test(href)) return href;
     const [path, hash = ''] = href.split('#');
