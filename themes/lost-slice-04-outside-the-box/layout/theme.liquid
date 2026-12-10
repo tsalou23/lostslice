@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title }}{% unless page_title contains shop.name %} · {{ shop.name }}{% endunless %}</title>
+<meta name="description" content="{{ page_description | default: 'Lost Slice — Outside the Box. Independent goods from Peristeri.' | escape }}">
+{{ 'ls5.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'ls-shopify.js' | asset_url }}"></script>
+{% render 'ls-data' %}
+{{ content_for_header }}
+</head>
+<body data-film="print">
+{{ content_for_layout }}
+</body>
+</html>

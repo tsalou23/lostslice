@@ -1,0 +1,538 @@
+{
+ "_note": "Sample prices, sizes and specs: replace with Lost Slice's real data. Artwork images are the brand's own artwork shown flat (no product photo exists).",
+ "categories": [
+  {
+   "id": "tees",
+   "en": "Tees",
+   "el": "Μπλουζάκια",
+   "group": "wear",
+   "count": 2
+  },
+  {
+   "id": "hoodies",
+   "en": "Hoodies",
+   "el": "Φούτερ",
+   "group": "wear",
+   "count": 1
+  },
+  {
+   "id": "cups",
+   "en": "Cups",
+   "el": "Ποτήρια",
+   "group": "bar",
+   "count": 1
+  },
+  {
+   "id": "pizza-boxes",
+   "en": "Pizza boxes",
+   "el": "Κουτιά πίτσας",
+   "group": "bar",
+   "count": 2
+  },
+  {
+   "id": "accessories",
+   "en": "Bags & stickers",
+   "el": "Τσάντες & αυτοκόλλητα",
+   "group": "goods",
+   "count": 2
+  }
+ ],
+ "products": [
+  {
+   "id": "tee-never-lost",
+   "category": "tees",
+   "artwork": [
+    "slogan"
+   ],
+   "isNew": true,
+   "title": {
+    "en": "“Never Really Lost” tee",
+    "el": "Μπλουζάκι Never Really Lost"
+   },
+   "colour": {
+    "en": "White, navy print",
+    "el": "Λευκό, μπλε σκούρο τύπωμα"
+   },
+   "desc": {
+    "en": "The tee the staff wear behind the bar: white, with the slogan tagged across the back in navy.",
+    "el": "Το μπλουζάκι που φοράει το προσωπικό πίσω από τη μπάρα: λευκό, με το σύνθημα σε μπλε σκούρο tag στην πλάτη."
+   },
+   "sizes": [
+    {
+     "size": "S",
+     "price": 32
+    },
+    {
+     "size": "M",
+     "price": 32
+    },
+    {
+     "size": "L",
+     "price": 32
+    },
+    {
+     "size": "XL",
+     "price": 32
+    }
+   ],
+   "specs": [
+    {
+     "en": "100% cotton, 180 g/m²",
+     "el": "100% βαμβάκι, 180 g/m²"
+    },
+    {
+     "en": "Screen-printed",
+     "el": "Μεταξοτυπία"
+    },
+    {
+     "en": "Regular fit, unisex",
+     "el": "Κανονική εφαρμογή, unisex"
+    }
+   ],
+   "images": [
+    {
+     "src": "products/tee-white-back.jpg",
+     "kind": "photo"
+    },
+    {
+     "src": "crops/tee-white-2.jpg",
+     "kind": "artwork"
+    },
+    {
+     "src": "ig/hl-friends_07.png",
+     "kind": "photo"
+    }
+   ],
+   "maker": "Lost Slice",
+   "thumb": "products/thumbs/tee-never-lost.jpg",
+   "from": 32,
+   "currency": "EUR",
+   "sample": true,
+   "_note": "Sample price, sizes and specs: replace with Lost Slice's real data."
+  },
+  {
+   "id": "tee-black-logo",
+   "category": "tees",
+   "artwork": [
+    "mascot"
+   ],
+   "isNew": true,
+   "title": {
+    "en": "Black logo tee",
+    "el": "Μαύρο μπλουζάκι με λογότυπο"
+   },
+   "colour": {
+    "en": "Black, logo on the chest",
+    "el": "Μαύρο, λογότυπο στο στήθος"
+   },
+   "desc": {
+    "en": "Black, with the Lost Slice logo small on the chest. Worn by the crew on party nights.",
+    "el": "Μαύρο, με το λογότυπο του Lost Slice μικρό στο στήθος. Το φοράει η ομάδα στα πάρτι."
+   },
+   "sizes": [
+    {
+     "size": "S",
+     "price": 30
+    },
+    {
+     "size": "M",
+     "price": 30
+    },
+    {
+     "size": "L",
+     "price": 30
+    },
+    {
+     "size": "XL",
+     "price": 30
+    }
+   ],
+   "specs": [
+    {
+     "en": "100% cotton, 180 g/m²",
+     "el": "100% βαμβάκι, 180 g/m²"
+    },
+    {
+     "en": "Screen-printed",
+     "el": "Μεταξοτυπία"
+    },
+    {
+     "en": "Regular fit, unisex",
+     "el": "Κανονική εφαρμογή, unisex"
+    }
+   ],
+   "images": [
+    {
+     "src": "products/art-tee-black.jpg",
+     "kind": "artwork"
+    },
+    {
+     "src": "ig/reels_01_DgcnMLOIsct_night-graffiti_frame4.png",
+     "kind": "photo"
+    }
+   ],
+   "maker": "Lost Slice",
+   "thumb": "products/thumbs/tee-black-logo.jpg",
+   "from": 30,
+   "currency": "EUR",
+   "sample": true,
+   "_note": "Sample price, sizes and specs: replace with Lost Slice's real data."
+  },
+  {
+   "id": "hoodie-badge",
+   "category": "hoodies",
+   "artwork": [
+    "badge"
+   ],
+   "isNew": true,
+   "title": {
+    "en": "Round badge hoodie",
+    "el": "Φούτερ με στρογγυλό σήμα"
+   },
+   "colour": {
+    "en": "Navy, badge on the back",
+    "el": "Μπλε σκούρο, σήμα στην πλάτη"
+   },
+   "desc": {
+    "en": "A heavy navy hoodie with the round chef badge large on the back. For the walk home at sunrise.",
+    "el": "Βαρύ μπλε σκούρο φούτερ με το στρογγυλό σήμα του σεφ μεγάλο στην πλάτη. Για τη βόλτα για το σπίτι το ξημέρωμα."
+   },
+   "sizes": [
+    {
+     "size": "S",
+     "price": 69
+    },
+    {
+     "size": "M",
+     "price": 69
+    },
+    {
+     "size": "L",
+     "price": 69
+    },
+    {
+     "size": "XL",
+     "price": 73
+    }
+   ],
+   "specs": [
+    {
+     "en": "80% cotton, 20% polyester, 320 g/m²",
+     "el": "80% βαμβάκι, 20% πολυεστέρας, 320 g/m²"
+    },
+    {
+     "en": "Brushed fleece inside",
+     "el": "Χνουδωτό εσωτερικό"
+    },
+    {
+     "en": "Relaxed fit, unisex",
+     "el": "Χαλαρή εφαρμογή, unisex"
+    }
+   ],
+   "images": [
+    {
+     "src": "crops/hoodie-render.jpg",
+     "kind": "artwork"
+    },
+    {
+     "src": "crops/badge.png",
+     "kind": "artwork"
+    }
+   ],
+   "maker": "Lost Slice",
+   "thumb": "products/thumbs/hoodie-badge.jpg",
+   "from": 69,
+   "currency": "EUR",
+   "sample": true,
+   "_note": "Sample price, sizes and specs: replace with Lost Slice's real data."
+  },
+  {
+   "id": "logo-cups",
+   "category": "cups",
+   "artwork": [
+    "slogan",
+    "mascot"
+   ],
+   "isNew": false,
+   "title": {
+    "en": "Logo cups, set of 4",
+    "el": "Ποτήρια με λογότυπο, σετ 4"
+   },
+   "colour": {
+    "en": "Clear, navy print",
+    "el": "Διάφανα, μπλε σκούρο τύπωμα"
+   },
+   "desc": {
+    "en": "The clear cups the bar pours into, with the logo on one side and the slogan on the other.",
+    "el": "Τα διάφανα ποτήρια που σερβίρει το μπαρ, με το λογότυπο στη μία πλευρά και το σύνθημα στην άλλη."
+   },
+   "sizes": [
+    {
+     "size": "one",
+     "price": 14
+    }
+   ],
+   "specs": [
+    {
+     "en": "Reusable polypropylene, 400 ml",
+     "el": "Επαναχρησιμοποιούμενο πολυπροπυλένιο, 400 ml"
+    },
+    {
+     "en": "Dishwasher safe, top rack",
+     "el": "Πλένονται στο πλυντήριο, πάνω ράφι"
+    },
+    {
+     "en": "Set of 4",
+     "el": "Σετ 4 τεμαχίων"
+    }
+   ],
+   "images": [
+    {
+     "src": "products/cup-neon.jpg",
+     "kind": "photo"
+    },
+    {
+     "src": "crops/cup-3.jpg",
+     "kind": "photo"
+    },
+    {
+     "src": "crops/cup-4.jpg",
+     "kind": "photo"
+    }
+   ],
+   "maker": "Lost Slice",
+   "thumb": "products/thumbs/logo-cups.jpg",
+   "from": 14,
+   "currency": "EUR",
+   "sample": true,
+   "_note": "Sample price, sizes and specs: replace with Lost Slice's real data."
+  },
+  {
+   "id": "box-pink-chef",
+   "category": "pizza-boxes",
+   "artwork": [
+    "mascot",
+    "checker"
+   ],
+   "isNew": false,
+   "title": {
+    "en": "Pink chef pizza box",
+    "el": "Ροζ κουτί πίτσας με τον σεφ"
+   },
+   "colour": {
+    "en": "Pink, red line drawing",
+    "el": "Ροζ, κόκκινο σχέδιο"
+   },
+   "desc": {
+    "en": "The box the machine's pizzas come in, sent flat and empty. Pink, with the running chef and a checker edge.",
+    "el": "Το κουτί που βγάζει το μηχάνημα τις πίτσες, σταλμένο επίπεδο και άδειο. Ροζ, με τον σεφ που τρέχει και καρό μπορντούρα."
+   },
+   "sizes": [
+    {
+     "size": "one",
+     "price": 9
+    }
+   ],
+   "specs": [
+    {
+     "en": "Corrugated card, 33 × 33 cm",
+     "el": "Κυματοειδές χαρτόνι, 33 × 33 εκ."
+    },
+    {
+     "en": "Ships flat, unused",
+     "el": "Αποστέλλεται επίπεδο, αχρησιμοποίητο"
+    },
+    {
+     "en": "Collectible, not for hot food",
+     "el": "Συλλεκτικό, όχι για ζεστό φαγητό"
+    }
+   ],
+   "images": [
+    {
+     "src": "products/box-pink.jpg",
+     "kind": "photo"
+    },
+    {
+     "src": "crops/box-1.jpg",
+     "kind": "photo"
+    },
+    {
+     "src": "crops/box-render.jpg",
+     "kind": "artwork"
+    }
+   ],
+   "maker": "Lost Slice",
+   "thumb": "products/thumbs/box-pink-chef.jpg",
+   "from": 9,
+   "currency": "EUR",
+   "sample": true,
+   "_note": "Sample price, sizes and specs: replace with Lost Slice's real data."
+  },
+  {
+   "id": "box-checkered",
+   "category": "pizza-boxes",
+   "artwork": [
+    "checker"
+   ],
+   "isNew": true,
+   "title": {
+    "en": "Checkered pizza box",
+    "el": "Καρό κουτί πίτσας"
+   },
+   "colour": {
+    "en": "Black and white",
+    "el": "Ασπρόμαυρο"
+   },
+   "desc": {
+    "en": "Black and white checkers all over, the box from the party-night stacks. Sent flat and empty.",
+    "el": "Ασπρόμαυρο καρό παντού, το κουτί από τις στοίβες των πάρτι. Σταλμένο επίπεδο και άδειο."
+   },
+   "sizes": [
+    {
+     "size": "one",
+     "price": 9
+    }
+   ],
+   "specs": [
+    {
+     "en": "Corrugated card, 33 × 33 cm",
+     "el": "Κυματοειδές χαρτόνι, 33 × 33 εκ."
+    },
+    {
+     "en": "Ships flat, unused",
+     "el": "Αποστέλλεται επίπεδο, αχρησιμοποίητο"
+    },
+    {
+     "en": "Collectible, not for hot food",
+     "el": "Συλλεκτικό, όχι για ζεστό φαγητό"
+    }
+   ],
+   "images": [
+    {
+     "src": "crops/box-2.jpg",
+     "kind": "photo"
+    },
+    {
+     "src": "ig/reels_05_DbgZMHgoMKV_graffiti-pizzabox-bar_frame2.png",
+     "kind": "photo"
+    }
+   ],
+   "maker": "Lost Slice",
+   "thumb": "products/thumbs/box-checkered.jpg",
+   "from": 9,
+   "currency": "EUR",
+   "sample": true,
+   "_note": "Sample price, sizes and specs: replace with Lost Slice's real data."
+  },
+  {
+   "id": "tote-chef",
+   "category": "accessories",
+   "artwork": [
+    "mascot"
+   ],
+   "isNew": false,
+   "title": {
+    "en": "Chef mascot tote",
+    "el": "Τσάντα με τη μασκότ"
+   },
+   "colour": {
+    "en": "Natural canvas, navy print",
+    "el": "Φυσικός καμβάς, μπλε σκούρο τύπωμα"
+   },
+   "desc": {
+    "en": "A canvas tote with the running chef on the front. Big enough for a box and two cans.",
+    "el": "Πάνινη τσάντα με τον σεφ που τρέχει μπροστά. Χωράει ένα κουτί και δύο κουτάκια."
+   },
+   "sizes": [
+    {
+     "size": "one",
+     "price": 22
+    }
+   ],
+   "specs": [
+    {
+     "en": "Cotton canvas, 280 g/m²",
+     "el": "Βαμβακερός καμβάς, 280 g/m²"
+    },
+    {
+     "en": "38 × 42 cm, long handles",
+     "el": "38 × 42 εκ., μακριά χερούλια"
+    },
+    {
+     "en": "Screen-printed",
+     "el": "Μεταξοτυπία"
+    }
+   ],
+   "images": [
+    {
+     "src": "crops/tote-1.jpg",
+     "kind": "artwork"
+    },
+    {
+     "src": "crops/mascot.png",
+     "kind": "artwork"
+    }
+   ],
+   "maker": "Lost Slice",
+   "thumb": "products/thumbs/tote-chef.jpg",
+   "from": 22,
+   "currency": "EUR",
+   "sample": true,
+   "_note": "Sample price, sizes and specs: replace with Lost Slice's real data."
+  },
+  {
+   "id": "sticker-pack",
+   "category": "accessories",
+   "artwork": [
+    "mascot",
+    "slogan",
+    "badge"
+   ],
+   "isNew": false,
+   "title": {
+    "en": "Sticker pack",
+    "el": "Πακέτο αυτοκόλλητα"
+   },
+   "colour": {
+    "en": "4 vinyl stickers",
+    "el": "4 αυτοκόλλητα βινυλίου"
+   },
+   "desc": {
+    "en": "Four vinyl stickers: the chef, the slogan, the pizzas and the pink badge.",
+    "el": "Τέσσερα αυτοκόλλητα βινυλίου: ο σεφ, το σύνθημα, οι πίτσες και το ροζ σήμα."
+   },
+   "sizes": [
+    {
+     "size": "one",
+     "price": 6
+    }
+   ],
+   "specs": [
+    {
+     "en": "Waterproof vinyl",
+     "el": "Αδιάβροχο βινύλιο"
+    },
+    {
+     "en": "Up to 9 cm",
+     "el": "Έως 9 εκ."
+    },
+    {
+     "en": "4 designs",
+     "el": "4 σχέδια"
+    }
+   ],
+   "images": [
+    {
+     "src": "crops/stickers-1.jpg",
+     "kind": "artwork"
+    }
+   ],
+   "maker": "Lost Slice",
+   "thumb": "products/thumbs/sticker-pack.jpg",
+   "from": 6,
+   "currency": "EUR",
+   "sample": true,
+   "_note": "Sample price, sizes and specs: replace with Lost Slice's real data."
+  }
+ ]
+}

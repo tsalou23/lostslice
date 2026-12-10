@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "css/style.css"
+        ],
+        "createdAt": "2026-12-03T22:25:56.670Z",
+        "reason": "Claude: the flagged borders are the cart drawer's edge against the page and the dividers between hour cells in the 24h strip, not accent tabs on cards"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-03T22:25:56.691Z",
+        "reason": "user chose 'Keep, from machine' colours for v2; cream is the riso paper stock the photos are printed on"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-03T22:38:13.921Z",
+        "reason": "Claude: same finding as css/style.css; the only one-sided borders are the cart drawer's edge and the 24h strip's cell dividers, no accent tabs on cards"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+<main id="main" tabindex="-1">
+  <div class="wrap night-top">
+    <div class="night-intro">
+      <p class="eyebrow" data-i18n="night.k"></p>
+      <h1 class="page-h" data-i18n="n.h"></h1>
+      <p class="sec__lede" data-i18n="n.lede"></p>
+      <p class="night-now"><span class="pill pill--pink" data-i18n="n.now"></span> <span class="mono" id="now-time"></span> · <span id="now-title"></span></p>
+      <nav class="jump" aria-labelledby="jump-h"><h2 class="jump__h" id="jump-h" data-i18n="n.jump"></h2><ol id="jump"></ol></nav>
+      <p class="night-sample" data-i18n="n.sample"></p>
+    </div>
+    <div class="night-dial" id="dial"></div>
+  </div>
+  <div class="wrap scenes" id="scenes"></div>
+</main>
+<script src="{{ 'ls-night.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "The Night",
+  "settings": []
+}
+{% endschema %}

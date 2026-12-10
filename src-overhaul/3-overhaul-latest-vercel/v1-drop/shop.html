@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="title.shop">Το drop · Lost Slice</title>
+<meta name="description" content="Μπλουζάκια, φούτερ, ποτήρια και κουτιά πίτσας από το Lost Slice, το μπαρ με το μηχάνημα πίτσας 24/7 στη Βεάκη, Περιστέρι.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#07080a">
+<link rel="icon" href="../assets/crops/badge.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800;900&family=Sofia+Sans:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@700&text=%E3%83%AD%E3%82%B9%E3%83%88%E3%83%BB%E3%82%B9%E3%83%A9%E3%82%A4%E3%82%B9%E3%83%94%E3%82%B6%E6%99%82%E9%96%93%E5%A4%9C%E6%96%B0%E4%BD%9C%E5%BA%97%E5%96%B6%E6%A5%AD%E4%B8%AD24&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: no-preference)').matches)document.documentElement.classList.add('enter');</script>
+<link rel="stylesheet" href="../shared/tweaks/tweaks.css">
+</head>
+<body>
+<!-- v1 · Neon station: pizza-tech brutalism. Black, acid yellow, cyan-graded photos, visible grid, hard edges.
+     Sofia Sans Extra Condensed (display) / Sofia Sans (text) / Fira Code (data): all include Greek. Katakana in Noto Sans JP, subset. -->
+<a class="skip" href="#main" data-i18n="skip">Μετάβαση στο περιεχόμενο</a>
+<header class="nav" id="site-header"></header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap page-head">
+    <h1 class="page-h" data-i18n="shop.h">Το drop</h1>
+    <p class="sec__lede" data-i18n="shop.lede"></p>
+  </div>
+  <div class="wrap shop">
+    <aside class="filters" id="filters" aria-labelledby="filters-h">
+      <div class="filters__head">
+        <h2 id="filters-h" data-i18n="filters">Φίλτρα</h2>
+        <button type="button" class="filters__close" id="filters-close" data-i18n-aria="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <div class="filters__body">
+        <fieldset><legend data-i18n="f.cat"></legend><div id="f-cat"></div></fieldset>
+        <fieldset><legend data-i18n="f.art"></legend><div id="f-art"></div></fieldset>
+        <fieldset><legend data-i18n="f.size"></legend><div id="f-size" class="checks--row"></div></fieldset>
+        <div class="price">
+          <label for="f-price" data-i18n="f.price"></label> <output id="f-price-out" for="f-price"></output>
+          <input type="range" id="f-price">
+        </div>
+        <button type="button" class="link filters__clear" id="f-clear" data-i18n="f.clear"></button>
+      </div>
+      <div class="filters__foot"><button type="button" class="btn btn-wide" id="filters-apply"></button></div>
+    </aside>
+    <div class="results">
+      <div class="toolbar">
+        <p class="results__count" id="results-count" tabindex="-1" aria-live="polite"></p>
+        <button type="button" class="filters__open" id="filters-open" aria-expanded="false" aria-controls="filters"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M6 10h8M8.5 14h3" stroke="currentColor" stroke-width="1.8"/></svg><span data-i18n="f.open"></span></button>
+        <label class="sort"><span data-i18n="sort"></span>
+          <select id="sort">
+            <option value="featured" data-i18n="sort.featured"></option>
+            <option value="low" data-i18n="sort.low"></option>
+            <option value="high" data-i18n="sort.high"></option>
+            <option value="az" data-i18n="sort.az"></option>
+          </select>
+        </label>
+      </div>
+      <div class="active" id="active" hidden></div>
+      <div class="grid grid--3" id="grid"></div>
+    </div>
+  </div>
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="../shared/js/i18n.js"></script>
+<script src="../shared/js/core.js"></script>
+<script src="js/ui.js"></script>
+<script src="../shared/js/dial.js"></script>
+<script src="../shared/js/shop.js"></script>
+<script src="../shared/tweaks/tweaks.js" data-version="v1"></script>
+</body>
+</html>

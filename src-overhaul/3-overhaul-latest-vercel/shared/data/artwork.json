@@ -1,0 +1,81 @@
+{
+ "_note": "The brand's own artwork. No artist is named because none is credited on the account.",
+ "artwork": [
+  {
+   "id": "slogan",
+   "name": {
+    "en": "We Were Never Really Lost",
+    "el": "We Were Never Really Lost"
+   },
+   "kind": {
+    "en": "Graffiti lettering",
+    "el": "Γκράφιτι γράμματα"
+   },
+   "about": {
+    "en": "The bar's slogan in hand-tagged letters. It is painted on the bar sign and printed on the staff tees.",
+    "el": "Το σύνθημα του μπαρ σε γράμματα tag. Είναι ζωγραφισμένο στην ταμπέλα του μπαρ και τυπωμένο στα μπλουζάκια του προσωπικού."
+   },
+   "image": "crops/slogan.png",
+   "imageOnDark": "crops/slogan-white.png",
+   "artist": null,
+   "_note": "Artist not credited on the account: ask Lost Slice who drew it before naming anyone."
+  },
+  {
+   "id": "mascot",
+   "name": {
+    "en": "The running chef",
+    "el": "Ο σεφ που τρέχει"
+   },
+   "kind": {
+    "en": "Mascot, ink line",
+    "el": "Μασκότ, γραμμή μελανιού"
+   },
+   "about": {
+    "en": "A chef sprinting with a pizza held high. He is on the lightbox outside, the pink boxes and the vending machine.",
+    "el": "Ένας σεφ που τρέχει με μια πίτσα ψηλά. Είναι στο φωτεινό κουτί απ' έξω, στα ροζ κουτιά και στο μηχάνημα πίτσας."
+   },
+   "image": "crops/mascot.png",
+   "imageOnDark": "crops/mascot-white.png",
+   "artist": null,
+   "_note": "Artist not credited on the account: ask Lost Slice who drew it before naming anyone."
+  },
+  {
+   "id": "badge",
+   "name": {
+    "en": "Round badge",
+    "el": "Στρογγυλό σήμα"
+   },
+   "kind": {
+    "en": "Logo badge",
+    "el": "Σήμα λογότυπου"
+   },
+   "about": {
+    "en": "The chef inside a navy circle with a blue neon ring, the mark the bar uses as its profile picture.",
+    "el": "Ο σεφ μέσα σε έναν μπλε σκούρο κύκλο με γαλάζιο δαχτυλίδι νέον, το σήμα που το μπαρ έχει για εικόνα προφίλ."
+   },
+   "image": "crops/badge.png",
+   "imageOnDark": "crops/badge.png",
+   "artist": null,
+   "_note": "Artist not credited on the account: ask Lost Slice who drew it before naming anyone."
+  },
+  {
+   "id": "checker",
+   "name": {
+    "en": "Checkerboard",
+    "el": "Καρό"
+   },
+   "kind": {
+    "en": "Pattern",
+    "el": "Μοτίβο"
+   },
+   "about": {
+    "en": "Pink and white, or black and white: the checkerboard on the boxes, the machine and the front of the bar.",
+    "el": "Ροζ και άσπρο ή μαύρο και άσπρο: το καρό στα κουτιά, στο μηχάνημα και στην πρόσοψη του μπαρ."
+   },
+   "image": "crops/neon247.jpg",
+   "imageOnDark": "crops/neon247.jpg",
+   "artist": null,
+   "_note": "Artist not credited on the account: ask Lost Slice who drew it before naming anyone."
+  }
+ ]
+}

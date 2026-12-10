@@ -1,0 +1,55 @@
+{% if template.name == 'cart' %}<script>window.LS_OPEN_CART = true;</script>{% endif %}
+<main id="main" tabindex="-1">
+  <div class="wrap page-head">
+    <h1 class="page-h" data-i18n="shop.h">Το drop, κουτάκι κουτάκι</h1>
+    <p class="sec__lede" data-i18n="shop.lede"></p>
+  </div>
+  <div class="wrap shop">
+    <aside class="filters" id="filters" aria-labelledby="filters-h">
+      <div class="filters__head">
+        <h2 id="filters-h" data-i18n="filters">Φίλτρα</h2>
+        <button type="button" class="filters__close" id="filters-close" data-i18n-aria="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <div class="filters__body">
+        <fieldset><legend data-i18n="f.cat"></legend><div id="f-cat"></div></fieldset>
+        <fieldset><legend data-i18n="f.art"></legend><div id="f-art"></div></fieldset>
+        <fieldset><legend data-i18n="f.size"></legend><div id="f-size" class="checks--row"></div></fieldset>
+        <div class="price">
+          <label for="f-price" data-i18n="f.price"></label> <output id="f-price-out" for="f-price"></output>
+          <input type="range" id="f-price">
+        </div>
+        <button type="button" class="link filters__clear" id="f-clear" data-i18n="f.clear"></button>
+      </div>
+      <div class="filters__foot"><button type="button" class="btn btn-wide" id="filters-apply"></button></div>
+    </aside>
+    <div class="results">
+      <div class="toolbar">
+        <p class="results__count" id="results-count" tabindex="-1" aria-live="polite"></p>
+        <button type="button" class="filters__open" id="filters-open" aria-expanded="false" aria-controls="filters"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M6 10h8M8.5 14h3" stroke="currentColor" stroke-width="1.8"/></svg><span data-i18n="f.open"></span></button>
+        <label class="sort"><span data-i18n="sort"></span>
+          <select id="sort">
+            <option value="featured" data-i18n="sort.featured"></option>
+            <option value="low" data-i18n="sort.low"></option>
+            <option value="high" data-i18n="sort.high"></option>
+            <option value="az" data-i18n="sort.az"></option>
+          </select>
+        </label>
+      </div>
+      <div class="active" id="active" hidden></div>
+      <ol class="steps"><li class="is-on" data-i18n="step.1"></li><li data-i18n="step.2"></li><li data-i18n="step.3"></li></ol>
+      <div class="vm__glass vm__glass--shop" id="grid" data-i18n-aria="vm.glass" role="group"></div>
+    </div>
+    <div class="shop__panel">
+      <div class="pp" id="pp" role="region" aria-labelledby="pp-h"><p class="pp__empty" data-i18n="pp.pick"></p></div>
+      <div class="vm__tray vm__tray--side"><span class="vm__tray-k" data-i18n="vm.tray"></span><span class="vm__flap" id="vm-flap" aria-hidden="true"></span><span class="vm__tray-msg" data-tray></span><button type="button" class="btn btn--light" data-open-cart data-i18n="tray.open"></button></div>
+    </div>
+  </div>
+</main>
+<script src="{{ 'ls-shop.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Shop",
+  "settings": []
+}
+{% endschema %}

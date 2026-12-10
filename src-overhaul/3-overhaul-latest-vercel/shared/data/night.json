@@ -1,0 +1,119 @@
+{
+ "_note": "Scene times follow the bar's sample hours (bar 20:00 to 04:00). The machine being open 24/7 is real.",
+ "sample": true,
+ "timezone": "Europe/Athens",
+ "machine": {
+  "open247": true,
+  "sample": false
+ },
+ "scenes": [
+  {
+   "id": "doors",
+   "start": "20:00",
+   "end": "23:00",
+   "title": {
+    "en": "Doors",
+    "el": "Ανοίγουμε"
+   },
+   "line": {
+    "en": "The lightbox comes on and the first drinks go out in the logo cups.",
+    "el": "Ανάβει το φωτεινό κουτί και τα πρώτα ποτά φεύγουν στα ποτήρια με το λογότυπο."
+   },
+   "photo": "crops/sign.jpg",
+   "products": [
+    "logo-cups",
+    "tee-never-lost"
+   ]
+  },
+  {
+   "id": "decks",
+   "start": "23:00",
+   "end": "02:00",
+   "title": {
+    "en": "Decks on",
+    "el": "Στα decks"
+   },
+   "line": {
+    "en": "Hip-hop on vinyl, the room fills and the crew is in the black tees.",
+    "el": "Hip-hop σε βινύλιο, ο χώρος γεμίζει και η ομάδα φοράει τα μαύρα μπλουζάκια."
+   },
+   "photo": "crops/dj.jpg",
+   "products": [
+    "tee-black-logo",
+    "hoodie-badge"
+   ]
+  },
+  {
+   "id": "pavement",
+   "start": "02:00",
+   "end": "04:00",
+   "title": {
+    "en": "Out on the pavement",
+    "el": "Έξω στο πεζοδρόμιο"
+   },
+   "line": {
+    "en": "Veaki Street turns into the dance floor's overflow.",
+    "el": "Η Βεάκη γίνεται η συνέχεια της πίστας."
+   },
+   "photo": "crops/crowd.jpg",
+   "products": [
+    "logo-cups",
+    "sticker-pack"
+   ]
+  },
+  {
+   "id": "machine",
+   "start": "04:00",
+   "end": "07:00",
+   "title": {
+    "en": "The machine",
+    "el": "Το μηχάνημα"
+   },
+   "line": {
+    "en": "The bar is closing, the machine is not. Pizza in a pink box, 24 hours a day.",
+    "el": "Το μπαρ κλείνει, το μηχάνημα όχι. Πίτσα σε ροζ κουτί, 24 ώρες το 24ωρο."
+   },
+   "photo": "crops/vending.jpg",
+   "products": [
+    "box-pink-chef",
+    "box-checkered"
+   ]
+  },
+  {
+   "id": "sunrise",
+   "start": "07:00",
+   "end": "12:00",
+   "title": {
+    "en": "Never really lost",
+    "el": "Never really lost"
+   },
+   "line": {
+    "en": "The walk home in a hoodie, the slogan on the back.",
+    "el": "Η βόλτα για το σπίτι με φούτερ, με το σύνθημα στην πλάτη."
+   },
+   "photo": "crops/graffiti-bar.jpg",
+   "products": [
+    "hoodie-badge",
+    "tee-never-lost"
+   ]
+  },
+  {
+   "id": "daylight",
+   "start": "12:00",
+   "end": "20:00",
+   "title": {
+    "en": "Daylight, machine on",
+    "el": "Μέρα, το μηχάνημα ανοιχτό"
+   },
+   "line": {
+    "en": "The bar sleeps. The 24/7H neon does not.",
+    "el": "Το μπαρ κοιμάται. Το νέον 24/7H όχι."
+   },
+   "photo": "crops/neon247.jpg",
+   "products": [
+    "tote-chef",
+    "box-pink-chef"
+   ]
+  }
+ ]
+}

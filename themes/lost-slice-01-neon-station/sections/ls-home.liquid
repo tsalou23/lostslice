@@ -1,0 +1,124 @@
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="hero__grid">
+      <figure class="cam">
+        <img src="{{ 'neon__crops__vending.webp' | asset_url }}" alt="" data-i18n-alt="altVend" width="900" height="1200" fetchpriority="high">
+        <figcaption><span class="cam__tl">LS / ARCHIVE 001</span><span class="cam__tr"><span data-i18n="hero.live"></span> <time data-clock></time></span><span class="cam__bl" data-i18n="hero.online"></span><span class="cam__jp" aria-hidden="true">24/7</span></figcaption>
+      </figure>
+      <div class="hero__copy">
+        <p class="tag"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.tag"></span></p>
+        <p class="station-id">PERISTERI, ATHENS <span>001 — 008</span></p>
+        <h1 id="hero-h" data-i18n="hero.h1"></h1>
+        <div class="hero__bottom"><p class="lead" data-i18n="hero.lead"></p><div class="actions">
+          <a class="btn" href="shop.html"><span data-i18n="hero.cta"></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+          <a class="btn btn--line" href="night.html" data-i18n="nav.night"></a>
+        </div></div>
+      </div>
+      <dl class="spec"><div><dt data-i18n="hero.m1"></dt><dd>08</dd></div><div><dt data-i18n="hero.m2"></dt><dd data-assumed>€6</dd></div><div><dt data-i18n="hero.m3"></dt><dd>S–XL</dd></div><div><dt data-i18n="hero.m4"></dt><dd>24/7</dd></div></dl>
+    </div>
+    <div class="drop-heading"><span>01 / DROP INDEX</span><a href="shop.html" data-i18n="newin.more"></a></div>
+    <ul class="drop" data-i18n-aria="dropLabel">
+      <li class="hcard in" style="--i:5"><a href="product.html?id=tee-never-lost">
+        <span class="hcard__img"><img src="{{ 'neon__products__tee-white-back.webp' | asset_url }}" width="296" height="400" alt="" data-i18n-alt="altTee"></span>
+        <span class="hcard__no">LS-01</span><span class="hcard__name" data-i18n="hero.p1"></span><span class="hcard__price" data-assumed>€32</span></a></li>
+      <li class="hcard in" style="--i:6"><a href="product.html?id=logo-cups">
+        <span class="hcard__img"><img src="{{ 'neon__products__cup-neon.webp' | asset_url }}" width="750" height="840" alt="" data-i18n-alt="altCup"></span>
+        <span class="hcard__no">LS-04</span><span class="hcard__name" data-i18n="hero.p2"></span><span class="hcard__price" data-assumed>€14</span></a></li>
+      <li class="hcard in" style="--i:7"><a href="product.html?id=box-pink-chef">
+        <span class="hcard__img"><img src="{{ 'neon__products__box-pink.webp' | asset_url }}" width="562" height="513" alt="" data-i18n-alt="altBox"></span>
+        <span class="hcard__no">LS-05</span><span class="hcard__name" data-i18n="hero.p3"></span><span class="hcard__price" data-assumed>€9</span></a></li>
+    </ul>
+    <div class="ticker" data-i18n-aria="ticker" role="marquee">
+      <button type="button" class="ticker__btn" data-ticker-toggle aria-pressed="false" data-i18n-aria="pause"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2v8M9 2v8" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="ticker__track" aria-hidden="true"><span>Open 24/7 · ピザ 24時間 · <b lang="el">Βεάκη 8, Περιστέρι</b> · Drop 01 · We were never really lost · Smart Pizza Station · </span><span>Open 24/7 · ピザ 24時間 · <b lang="el">Βεάκη 8, Περιστέρι</b> · Drop 01 · We were never really lost · Smart Pizza Station · </span></div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="newin-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><h2 class="sec-h" id="newin-h" data-i18n="newin.h"></h2><p class="sec__lede" data-i18n="newin.lede"></p></div>
+        <a class="link" href="shop.html" data-i18n="newin.more"></a>
+      </div>
+      <div class="grid grid--4" id="newin-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec sec--line" aria-labelledby="cats-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><h2 class="sec-h" id="cats-h" data-i18n="cats.h"></h2><p class="sec__lede" data-i18n="cats.lede"></p></div>
+      </div>
+      <div class="cats" id="cats"></div>
+    </div>
+  </section>
+
+  <section class="sec sec--line" aria-labelledby="art-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><h2 class="sec-h" id="art-h" data-i18n="art.h"></h2><p class="sec__lede" data-i18n="art.lede"></p></div>
+      </div>
+      <div class="arts" id="art"></div>
+    </div>
+  </section>
+
+  <section class="transmission" aria-labelledby="transmission-h">
+    <div class="transmission__photo"><img src="{{ 'neon__crops__graffiti-bar.webp' | asset_url }}" alt="" loading="lazy"></div>
+    <div class="transmission__copy"><p class="eyebrow">02 / AFTER HOURS</p><h2 id="transmission-h" data-i18n="over.story"></h2><p data-i18n="over.desc"></p><a class="btn" href="night.html" data-i18n="night.open"></a></div>
+  </section>
+  <section class="sec sec--tint" aria-labelledby="night-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow" data-i18n="night.k"></p><h2 class="sec-h" id="night-h" data-i18n="night.h"></h2><p class="sec__lede" data-i18n="night.lede"></p></div>
+      </div>
+      <div class="nt" id="night-teaser"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit" aria-labelledby="visit-h">
+    <div class="wrap visit">
+      <div>
+        <p class="eyebrow" data-i18n="visit.k"></p>
+        <h2 class="sec-h" id="visit-h" data-i18n="visit.h"></h2>
+        <p class="sec__lede" data-i18n="visit.lede"></p>
+        <div class="vis" id="visit-info"></div>
+      </div>
+      <div class="visit__side">
+        <figure class="visit__photo"><img src="{{ 'crops__vending.webp' | asset_url }}" alt="" loading="lazy"></figure>
+        <div class="visit__map" id="visit-map"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--line" aria-labelledby="insta-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2 class="sec-h" id="insta-h" data-i18n="insta.h"></h2>
+        <a class="link" id="insta-follow" href="#" rel="noopener" data-i18n="insta.follow"></a>
+      </div>
+      <ul class="insta" id="insta"></ul>
+    </div>
+  </section>
+
+  <section class="sec sec--line" aria-labelledby="news-h">
+    <div class="wrap news">
+      <div><h2 class="sec-h" id="news-h" data-i18n="news.h"></h2><p class="sec__lede" data-i18n="news.lede"></p></div>
+      <form class="news__form" id="news-form" novalidate>
+        <label for="news-email" data-i18n="news.label"></label>
+        <div class="news__row">
+          <input id="news-email" type="email" autocomplete="email" required data-i18n-ph="news.ph" aria-describedby="news-msg">
+          <button class="btn" type="submit" data-i18n="news.btn"></button>
+        </div>
+        <p class="news__msg" id="news-msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<script src="{{ 'ls-home.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Home",
+  "settings": []
+}
+{% endschema %}

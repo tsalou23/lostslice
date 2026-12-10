@@ -1,0 +1,51 @@
+{% if template.name == 'cart' %}<script>window.LS_OPEN_CART = true;</script>{% endif %}
+<main id="main" tabindex="-1">
+  <div class="wrap page-head">
+    <p class="eyebrow" data-i18n="newin.k"></p>
+    <h1 class="page-h" data-i18n="shop.h">Το drop</h1>
+    <p class="sec__lede" data-i18n="shop.lede"></p>
+  </div>
+  <div class="wrap shop">
+    <aside class="filters" id="filters" aria-labelledby="filters-h">
+      <div class="filters__head">
+        <h2 id="filters-h" data-i18n="filters">Φίλτρα</h2>
+        <button type="button" class="filters__close" id="filters-close" data-i18n-aria="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <div class="filters__body">
+        <fieldset><legend data-i18n="f.cat"></legend><div id="f-cat"></div></fieldset>
+        <fieldset><legend data-i18n="f.art"></legend><div id="f-art"></div></fieldset>
+        <fieldset><legend data-i18n="f.size"></legend><div id="f-size" class="checks--row"></div></fieldset>
+        <div class="price">
+          <label for="f-price" data-i18n="f.price"></label> <output id="f-price-out" for="f-price"></output>
+          <input type="range" id="f-price">
+        </div>
+        <button type="button" class="link filters__clear" id="f-clear" data-i18n="f.clear"></button>
+      </div>
+      <div class="filters__foot"><button type="button" class="cta btn-wide" id="filters-apply"></button></div>
+    </aside>
+    <div class="results">
+      <div class="toolbar">
+        <p class="results__count" id="results-count" tabindex="-1" aria-live="polite"></p>
+        <button type="button" class="filters__open pill" id="filters-open" aria-expanded="false" aria-controls="filters"><span data-i18n="f.open"></span></button>
+        <label class="sort"><span data-i18n="sort"></span>
+          <select id="sort">
+            <option value="featured" data-i18n="sort.featured"></option>
+            <option value="low" data-i18n="sort.low"></option>
+            <option value="high" data-i18n="sort.high"></option>
+            <option value="az" data-i18n="sort.az"></option>
+          </select>
+        </label>
+      </div>
+      <div class="active" id="active" hidden></div>
+      <div class="grid grid--3" id="grid"></div>
+    </div>
+  </div>
+</main>
+<script src="{{ 'ls-shop.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Shop",
+  "settings": []
+}
+{% endschema %}

@@ -1,0 +1,5 @@
+.DS_Store
+build/.img-cache/
+.venv/
+__pycache__/
+.shopify/

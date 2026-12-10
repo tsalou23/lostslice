@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="title.shop">Το drop · Lost Slice</title>
+<meta name="description" content="Όλο το merch του Lost Slice: μπλουζάκια, φούτερ, ποτήρια, κουτιά πίτσας και αυτοκόλλητα.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="icon" href="../assets/crops/badge.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wdth,wght@62.5..100,700..900&family=Commissioner:wght@400..700&family=Noto+Sans+Mono:wght@400..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: no-preference)').matches)document.documentElement.classList.add('enter');</script>
+<link rel="stylesheet" href="../shared/tweaks/tweaks.css">
+</head>
+<body>
+<!-- v3 · Lookbook (high-end-visual-design). Vibe: soft structuralism on white, a streetwear drop.
+     Layout: wordmark across the page over a row of three full-height looks (editorial split on phones).
+     Photos: the bar's own, in their own colours. Type: Noto Sans Display condensed 900 / Commissioner / Noto Sans Mono, all with Greek. -->
+<a class="skip" href="#main" data-i18n="skip">Μετάβαση στο περιεχόμενο</a>
+<header class="nav" id="site-header"></header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap page-head">
+    <p class="eyebrow" data-i18n="newin.k"></p>
+    <h1 class="page-h" data-i18n="shop.h">Το drop</h1>
+    <p class="sec__lede" data-i18n="shop.lede"></p>
+  </div>
+  <div class="wrap shop">
+    <aside class="filters" id="filters" aria-labelledby="filters-h">
+      <div class="filters__head">
+        <h2 id="filters-h" data-i18n="filters">Φίλτρα</h2>
+        <button type="button" class="filters__close" id="filters-close" data-i18n-aria="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <div class="filters__body">
+        <fieldset><legend data-i18n="f.cat"></legend><div id="f-cat"></div></fieldset>
+        <fieldset><legend data-i18n="f.art"></legend><div id="f-art"></div></fieldset>
+        <fieldset><legend data-i18n="f.size"></legend><div id="f-size" class="checks--row"></div></fieldset>
+        <div class="price">
+          <label for="f-price" data-i18n="f.price"></label> <output id="f-price-out" for="f-price"></output>
+          <input type="range" id="f-price">
+        </div>
+        <button type="button" class="link filters__clear" id="f-clear" data-i18n="f.clear"></button>
+      </div>
+      <div class="filters__foot"><button type="button" class="cta btn-wide" id="filters-apply"></button></div>
+    </aside>
+    <div class="results">
+      <div class="toolbar">
+        <p class="results__count" id="results-count" tabindex="-1" aria-live="polite"></p>
+        <button type="button" class="filters__open pill" id="filters-open" aria-expanded="false" aria-controls="filters"><span data-i18n="f.open"></span></button>
+        <label class="sort"><span data-i18n="sort"></span>
+          <select id="sort">
+            <option value="featured" data-i18n="sort.featured"></option>
+            <option value="low" data-i18n="sort.low"></option>
+            <option value="high" data-i18n="sort.high"></option>
+            <option value="az" data-i18n="sort.az"></option>
+          </select>
+        </label>
+      </div>
+      <div class="active" id="active" hidden></div>
+      <div class="grid grid--3" id="grid"></div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer" id="site-footer"></footer>
+<script src="../shared/js/i18n.js"></script>
+<script src="../shared/js/core.js"></script>
+<script src="js/ui.js"></script>
+<script src="../shared/js/shop.js"></script>
+<script src="../shared/tweaks/tweaks.js" data-version="v3"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost Slice pitch</title>
+<meta name="description" content="Three design directions for the Lost Slice merch e-shop, Peristeri.">
+<link rel="icon" href="assets/crops/badge.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #1d1c1a; --panel: #262522; --line: #3a3833; --text: #efe9dd; --muted: #aaa293; --teal: #ff8fc1; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--bg); color: var(--text); font: 15px/1.5 Commissioner, system-ui, sans-serif; min-height: 100vh; }
+  ::selection { background: var(--teal); color: #000e35; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+  .wrap { width: min(100% - 32px, 1480px); margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; padding: 28px 0 8px; }
+  header img { height: 44px; width: auto; filter: brightness(1.35); }
+  header h1 { margin: 0; font-size: 15px; font-weight: 500; color: var(--muted); }
+  .intro { margin: 24px 0 36px; max-width: 46rem; font-size: 17px; color: #d6d0c4; }
+  .intro b { color: var(--text); font-weight: 600; }
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; padding-bottom: 56px; }
+  .card { background: var(--panel); border-radius: 14px; box-shadow: 0 0 0 1px var(--line); overflow: hidden; display: flex; flex-direction: column; }
+  .shot { position: relative; display: block; aspect-ratio: 1440 / 900; overflow: hidden; background: #fff; border-bottom: 1px solid var(--line); }
+  .shot iframe { position: absolute; top: 0; left: 0; width: 1440px; height: 900px; border: 0; transform-origin: 0 0; pointer-events: none; }
+  .shot::after { content: ""; position: absolute; inset: 0; transition: background-color .2s; }
+  .shot:hover::after { background: rgba(255, 255, 255, 0.04); }
+  .body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .name { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 20px; font-weight: 600; }
+  kbd { font: 600 12px/1 Commissioner, sans-serif; color: var(--teal); border: 1px solid var(--teal); border-radius: 5px; padding: 4px 7px; }
+  .concept { margin: 0; color: #d6d0c4; }
+  .meta { margin: 0; font-size: 13px; color: var(--muted); }
+  .pages { list-style: none; margin: auto 0 0; padding: 12px 0 0; display: flex; flex-wrap: wrap; gap: 6px; border-top: 1px solid var(--line); }
+  .pages a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border-radius: 8px; background: #2e2c29; text-decoration: none; font-size: 14px; transition: background-color .15s; }
+  .pages a:hover { background: #3a3834; }
+  .pages a.primary { background: var(--teal); color: #000e35; font-weight: 600; }
+  .pages a.primary:hover { background: #ffa9cf; }
+  footer { padding: 0 0 40px; color: var(--muted); font-size: 13px; }
+  .pitch-title { margin-top: 40px; padding: 28px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 12px; }
+  .pitch-title p { grid-column: 1/-1; margin:0; color:var(--teal); font-size:12px; letter-spacing:.14em; }
+  .pitch-title h2 { margin:0; font-size:clamp(42px,6vw,88px); font-weight:600; letter-spacing:-.065em; line-height:.97; }
+  .pitch-title span { color:var(--muted); font-size:13px; }
+  .card { border-radius:8px; transition:box-shadow .2s; }
+  .card:hover { box-shadow:0 0 0 1px var(--teal); }
+  .shot { background:var(--panel); }
+  .meta { min-height:3em; }
+  @media(max-width:700px){.pitch-title{grid-template-columns:1fr}.pitch-title span{margin-top:8px}}
+  @media (max-width: 1100px) { .cards { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 700px) { .cards { grid-template-columns: 1fr; } }
+  :root { --bg:#111311; --panel:#1b1e1a; --line:#363c34; --text:#f4f1e9; --muted:#a9aca2; --teal:#ff90c2; }
+  .wrap { width:min(100% - 48px,1540px); }
+  .pitch-title { margin-top:24px; padding:24px 0 18px; }
+  .pitch-title h2 { font-size:clamp(46px,6.6vw,104px); }
+  .intro { font-size:15px; max-width:76ch; margin:14px 0 30px; }
+  .cards { gap:16px; }
+  .card { border-radius:4px; }
+  .shot { aspect-ratio:1440/900; }
+  .body { padding:20px; }
+  .name { font-size:23px; letter-spacing:-.03em; }
+  .pages a { border-radius:3px; }
+  .card:nth-child(1) { border-top:4px solid #dfff32; }.card:nth-child(2) { border-top:4px solid #ff90c2; }.card:nth-child(3) { border-top:4px solid #f4f1e9; }
+  @media(max-width:700px){.wrap{width:calc(100% - 28px)}.pitch-title h2{font-size:clamp(42px,10vw,76px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="assets/crops/badge.png" alt="Lost Slice" width="44" height="44" style="filter:none">
+    <h1>Lost Slice / Design pitch</h1>
+  </header>
+  <div class="pitch-title"><p>PERISTERI / MERCH DROP 01 / OVERHAUL EDITION</p><h2>One brand.<br>Three directions.</h2><span>Interactive storefront prototypes · EL / EN</span></div>
+  <p class="intro">Three directions for the <b>Lost Slice</b> merch shop, the bar with the 24/7 pizza machine on Veaki Street, Peristeri. Each one is a full shop: home, shop with filters, product page, the night feature and the bag, in Greek and English. Press <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to open one. On any page, the <b>Tweaks</b> button (bottom right) changes fonts, colours, sizes and motion; changes are saved in your browser and one click resets them.</p>
+
+  <main class="cards" id="cards"></main>
+  <footer>Overhaul pitch preview · All three directions share the same sample catalogue. Prices, opening hours and contacts are sample data until Lost Slice sends the real ones.</footer>
+</div>
+<script>
+const versions = [
+  { n: 1, name: 'Neon station', path: 'v1-drop/', feature: 'The Night', concept: 'Night transmission: a photo-led campaign, signal-yellow manifesto, archive imagery and a live Athens clock.', meta: 'Black, signal yellow, ice cyan · Sofia Sans Extra Condensed, Sofia Sans, Fira Code · tech brutalism' },
+  { n: 2, name: 'The machine', path: 'v2-poster/', feature: 'The 24h log', concept: 'The street-side cabinet: an illustrated poster, checkerboard crown, eight merchandise slots, product controls and a working pick-up tray.', meta: 'Cream, navy, machine pink, button red · Dela Gothic One, Geologica, JetBrains Mono, Tiny5 · retro retail' },
+  { n: 3, name: 'Lookbook', path: 'v3-lookbook/', feature: 'Lookbook', concept: 'The after-hours issue: a magazine cover, oversized campaign headline, asymmetrical photo spreads and understated commerce.', meta: 'Warm ivory, black, pink · Noto Sans Display, Commissioner, Noto Sans Mono · editorial streetwear' },
+];
+const pagesOf = v => [['Home', 'index.html'], ['Shop', 'shop.html'], ['Product', 'product.html?id=tee-never-lost'], [v.feature, 'night.html'], ['README', 'README.md']];
+document.getElementById('cards').innerHTML = versions.map(v => `
+  <article class="card">
+    <a class="shot" href="${v.path}index.html" aria-label="Open ${v.name}" tabindex="-1"><iframe src="${v.path}index.html" title="${v.name} preview" tabindex="-1" aria-hidden="true"></iframe></a>
+    <div class="body">
+      <h2 class="name"><kbd>${v.n}</kbd>${v.name}</h2>
+      <p class="concept">${v.concept}</p>
+      <p class="meta">${v.meta}</p>
+      <ul class="pages">${pagesOf(v).map(([l, p], i) => `<li><a ${i === 0 ? 'class="primary" ' : ''}href="${v.path}${p}">${l}</a></li>`).join('')}</ul>
+    </div>
+  </article>`).join('');
+function fit() { document.querySelectorAll('.shot').forEach(s => { const f = s.querySelector('iframe'); if (f) f.style.transform = `scale(${s.clientWidth / 1440})`; }); }
+new ResizeObserver(fit).observe(document.getElementById('cards'));
+addEventListener('keydown', e => {
+  if (e.metaKey || e.ctrlKey || e.altKey || /input|select|textarea/i.test(e.target.tagName)) return;
+  const v = versions.find(x => String(x.n) === e.key); if (v) location.href = v.path + 'index.html';
+});
+</script>
+</body>
+</html>

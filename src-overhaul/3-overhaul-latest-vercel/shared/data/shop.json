@@ -1,0 +1,88 @@
+{
+ "name": "Lost Slice",
+ "what": {
+  "en": "Bar and 24/7 Smart Pizza Station",
+  "el": "Μπαρ και 24/7 Smart Pizza Station"
+ },
+ "slogan": "We were never really lost",
+ "address": {
+  "street": {
+   "en": "Veaki 8",
+   "el": "Βεάκη 8"
+  },
+  "streetNoNumber": {
+   "en": "Veaki Street",
+   "el": "Οδός Βεάκη"
+  },
+  "district": {
+   "en": "Peristeri",
+   "el": "Περιστέρι"
+  },
+  "city": {
+   "en": "Athens",
+   "el": "Αθήνα"
+  }
+ },
+ "mapQuery": "Βεάκη 8, Περιστέρι",
+ "lat": 38.0135,
+ "lng": 23.6915,
+ "coordsApprox": true,
+ "hours": {
+  "bar": [
+   {
+    "days": {
+     "en": "Tuesday to Thursday",
+     "el": "Τρίτη ως Πέμπτη"
+    },
+    "open": "20:00",
+    "close": "02:00"
+   },
+   {
+    "days": {
+     "en": "Friday and Saturday",
+     "el": "Παρασκευή και Σάββατο"
+    },
+    "open": "20:00",
+    "close": "04:00"
+   },
+   {
+    "days": {
+     "en": "Sunday and Monday",
+     "el": "Κυριακή και Δευτέρα"
+    },
+    "open": null,
+    "close": null
+   }
+  ],
+  "machine": {
+   "en": "Open 24/7",
+   "el": "Ανοιχτό 24/7"
+  }
+ },
+ "email": "hello@lostslice.example",
+ "instagram": "https://www.instagram.com/lost.slice/",
+ "shipping": {
+  "pickup": {
+   "en": "Free pick-up at the bar",
+   "el": "Δωρεάν παραλαβή από το μπαρ"
+  },
+  "greece": {
+   "en": "Shipping across Greece, €4, free over €50",
+   "el": "Αποστολή σε όλη την Ελλάδα, €4, δωρεάν πάνω από €50"
+  },
+  "days": {
+   "en": "2 to 4 working days",
+   "el": "2 με 4 εργάσιμες"
+  }
+ },
+ "sample": {
+  "hours.bar": true,
+  "email": true,
+  "shipping": true,
+  "coords": true,
+  "hours.machine": false,
+  "address": false,
+  "instagram": false
+ },
+ "_note": "Bar hours, email (.example), shipping terms and coordinates are sample. The address, the 24/7 machine and Instagram are real."
+}
