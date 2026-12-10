@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080a">
+<link rel="icon" href="{{ 'crops__badge.webp' | asset_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800;900&family=Sofia+Sans:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@700&text=%E3%83%AD%E3%82%B9%E3%83%88%E3%83%BB%E3%82%B9%E3%83%A9%E3%82%A4%E3%82%B9%E3%83%94%E3%82%B6%E6%99%82%E9%96%93%E5%A4%9C%E6%96%B0%E4%BD%9C%E5%BA%97%E5%96%B6%E6%A5%AD%E4%B8%AD24&display=swap" rel="stylesheet">
+{{ 'ls-style.css' | asset_url | stylesheet_tag }}
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: no-preference)').matches)document.documentElement.classList.add('enter');</script>
+{%- liquid
+  case template.name
+    when 'index'
+      assign ls_title_key = 'title.home'
+    when 'product'
+      assign ls_title_key = 'title.product'
+    when 'page'
+      if template.suffix == 'night'
+        assign ls_title_key = 'title.night'
+      endif
+    when 'collection', 'list-collections', 'search', 'cart'
+      assign ls_title_key = 'title.shop'
+  endcase
+-%}
+<title>{{ page_title }}{% unless page_title contains shop.name %} · {{ shop.name }}{% endunless %}</title>
+<meta name="description" content="{{ page_description | default: 'Μπλουζάκια, φούτερ, ποτήρια και κουτιά πίτσας από το Lost Slice, το μπαρ με το μηχάνημα πίτσας 24/7 στη Βεάκη, Περιστέρι.' | escape }}">
+<script src="{{ 'ls-shopify.js' | asset_url }}"></script>
+{% render 'ls-data' %}
+<script src="{{ 'ls-i18n.js' | asset_url }}" defer></script><script src="{{ 'ls-core.js' | asset_url }}" defer></script><script src="{{ 'ls-ui.js' | asset_url }}" defer></script><script src="{{ 'ls-dial.js' | asset_url }}" defer></script>
+{{ content_for_header }}
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Μετάβαση στο περιεχόμενο</a>
+<header class="nav" id="site-header"></header>
+{{ content_for_layout }}
+<footer id="site-footer"></footer>
+</body>
+</html>
