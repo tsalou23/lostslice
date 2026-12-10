@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "main": {
+      "type": "ls-shop",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

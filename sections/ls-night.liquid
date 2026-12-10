@@ -1,0 +1,29 @@
+<main id="main" tabindex="-1">
+  <div class="wrap">
+    <div class="log-head">
+      <div><h1 class="page-h" data-i18n="n.h">Το 24ωρο του μηχανήματος</h1><p class="sec__lede" data-i18n="n.lede"></p></div>
+      <p class="log-clock"><small data-i18n="n.clock"></small><time id="now-time"></time></p>
+    </div>
+    <nav id="jump"><div class="strip" id="strip"></div></nav>
+    <p class="strip__hours" aria-hidden="true"><span>20:00</span><span>00:00</span><span>04:00</span><span>08:00</span><span>12:00</span><span>16:00</span><span>20:00</span></p>
+    <div class="log">
+      <div>
+        <div class="log__paper">
+          <div class="log__top"><img src="{{ 'crops__badge.webp' | asset_url }}" alt="" width="72" height="72"><b>Lost Slice</b><p data-i18n="n.receipt"></p><p data-loc-address></p></div>
+          <div id="shifts"></div>
+          <p class="log__end"><b id="log-total"></b>We were never really lost</p>
+        </div>
+        <p class="log-note" data-i18n="n.sample"></p>
+      </div>
+      <div class="log__photos"><figure><img id="log-photo" src="{{ 'riso__crops__sign.webp' | asset_url }}" alt="" width="800" height="1000"></figure><p id="log-photo-cap" aria-live="off"></p></div>
+    </div>
+  </div>
+</main>
+<script src="{{ 'ls-v-log.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "The Night",
+  "settings": []
+}
+{% endschema %}

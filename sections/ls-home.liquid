@@ -1,0 +1,93 @@
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-h" data-enter>
+    <div class="wrap">
+      <div class="hero__copy">
+        <div class="poster-main"><p class="hero__fact"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.fact"></span></p><h1 id="hero-h" data-i18n="hero.h1"></h1></div>
+        <div class="poster-badge" aria-hidden="true"><img src="{{ 'crops__mascot.webp' | asset_url }}" alt=""><span>DROP<br>01</span></div>
+        <div class="hero__side"><p class="lead" data-i18n="hero.lead"></p><a class="link link--arrow" href="shop.html"><span data-i18n="hero.cta"></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
+      </div>
+      <div class="vm" id="vm"></div>
+    </div>
+  </section>
+
+  <section class="sec sec--glass" aria-labelledby="newin-h">
+    <div class="wrap">
+      <div class="head-row">
+        <div><h2 class="sec-h" id="newin-h" data-i18n="newin.h"></h2><p class="sec__lede" data-i18n="newin.lede"></p></div>
+        <a class="link link--arrow" href="shop.html"><span data-i18n="newin.more"></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+      </div>
+      <nav class="chips" id="cats" data-i18n-aria="cats.h"></nav>
+      <div class="grid grid--4" id="newin-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="art-h">
+    <div class="wrap">
+      <div class="head-row">
+        <div><h2 class="sec-h" id="art-h" data-i18n="art.h"></h2><p class="sec__lede" data-i18n="art.lede"></p></div>
+      </div>
+      <div class="arts" id="art"></div>
+    </div>
+  </section>
+
+  <section class="sec sec--navy" aria-labelledby="log-h">
+    <div class="wrap log-teaser">
+      <div class="log-teaser__copy">
+        <h2 class="sec-h" id="log-h" data-i18n="night.h"></h2>
+        <p class="sec__lede" data-i18n="night.lede"></p>
+        <div class="receipt receipt--mini">
+          <p class="receipt__now" id="log-now"></p>
+          <h3 class="receipt__title" id="log-title"></h3>
+          <p class="receipt__line" id="log-line"></p>
+          <ul class="receipt__rows" id="log-items"></ul>
+        </div>
+        <a class="btn btn--light" href="night.html" data-i18n="night.open"></a>
+      </div>
+      <figure class="log-teaser__photo" data-moment="picture-develops"><img id="log-photo" src="{{ 'riso__crops__sign.webp' | asset_url }}" alt="" width="1200" height="900" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="sec visit" id="visit" data-place="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 class="sec-h" id="visit-h" data-i18n="visit.h"></h2>
+      <p class="type-moment" id="visit-place"></p>
+      <div class="visit__split">
+        <div class="visit__panel">
+          <p class="visit__lede" data-i18n="visit.lede"></p>
+          <div class="visit__info" id="visit-info"></div>
+        </div>
+        <div class="visit__map" id="visit-map"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="insta-h">
+    <div class="wrap">
+      <div class="head-row">
+        <h2 class="sec-h" id="insta-h" data-i18n="insta.h"></h2>
+        <a class="link link--arrow" id="insta-follow" href="#" rel="noopener"><span data-i18n="insta.follow"></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+      </div>
+      <ul class="insta" id="insta"></ul>
+      <form class="news" id="news-form" novalidate>
+        <div><h3 class="news__h" data-i18n="news.h"></h3><p class="news__lede" data-i18n="news.lede"></p></div>
+        <div>
+          <label for="news-email" data-i18n="news.label"></label>
+          <div class="news__row">
+            <input id="news-email" type="email" autocomplete="email" required data-i18n-ph="news.ph" aria-describedby="news-msg">
+            <button class="btn" type="submit" data-i18n="news.btn"></button>
+          </div>
+          <p class="news__msg" id="news-msg" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+<script src="{{ 'ls-v-home.js' | asset_url }}" defer></script>
+<script type="module" src="{{ 'moments.js' | asset_url }}"></script>
+
+{% schema %}
+{
+  "name": "Home",
+  "settings": []
+}
+{% endschema %}
